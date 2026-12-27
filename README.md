@@ -62,3 +62,4 @@ Adopt the preview-first habit from day one. Never apply a pattern without scroll
 Renamer Pro Desktop Mac is a third-party utility. Mac and Windows are trademarks of their respective owners. Feature names and interface behaviour described here reflect the user's own experience and may differ between releases.
 
 <!-- m:665103a63e -->
+
